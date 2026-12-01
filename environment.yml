@@ -1,0 +1,26 @@
+name: codonkit
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python>=3.10
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - statsmodels
+  - biopython
+  - openpyxl
+  - matplotlib
+  - plotly
+  - jinja2
+  - pytest
+  - mafft
+  - trimal
+  - iqtree
+  - fasttree
+  - ete3
+  - pip:
+      - weasyprint
+      - -e .
